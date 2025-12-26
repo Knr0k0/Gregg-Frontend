@@ -41,7 +41,7 @@ const Practice = ({ onBack }) => {
     const drawCanvas = drawCanvasRef.current;
     
     if (guideCanvas && drawCanvas) {
-      const width = Math.min(600, window.innerWidth - 40);
+      const width = Math.min(1000, window.innerWidth - 40);
       const height = 400;
       
       guideCanvas.width = width;
@@ -141,14 +141,14 @@ const Practice = ({ onBack }) => {
           const scale = Math.min(
             guideCanvas.width / vbWidth,
             guideCanvas.height / vbHeight
-          ) * 1.2;
+          ) * 1.1;
           
           const drawWidth = vbWidth * scale;
           const drawHeight = vbHeight * scale;
           
           // Center horizontally and vertically in the canvas (shift left a bit)
-          const offsetX = (guideCanvas.width - drawWidth) / 2 - 100;
-          const offsetY = (guideCanvas.height - drawHeight) / 2;
+          const offsetX = (guideCanvas.width - drawWidth) / 2 - 120;
+          const offsetY = (guideCanvas.height - drawHeight) / 2 - 20;
 
           guideCtx.drawImage(img, offsetX, offsetY, drawWidth, drawHeight);
           URL.revokeObjectURL(url);

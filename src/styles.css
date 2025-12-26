@@ -2239,7 +2239,7 @@ body {
 }
 
 .drawing-canvas {
-  width: 400px;
+  width: 1000px;
   height: 400px;
   max-width: 100%;
   background: rgba(20, 10, 10, 0.8);
@@ -2625,7 +2625,7 @@ body {
 }
 
 .practice-container {
-  max-width: 1000px;
+  max-width: 1400px;
   width: 95%;
   padding: 2rem;
   background: rgba(0, 0, 0, 0.7);
@@ -2674,7 +2674,7 @@ body {
 
 .practice-content {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 2fr 1fr;
   gap: 2rem;
 }
 
@@ -3993,7 +3993,7 @@ body {
     overflow: hidden;
     margin: 20px 0;
     width: 100%;
-    max-width: 600px;
+    max-width: 1000px;
     height: 400px;
 }
 
@@ -4099,7 +4099,7 @@ body {
 /* Practice page specific layout */
 .practice-content {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 2fr 1fr;
     gap: 30px;
     padding: 30px;
 }
